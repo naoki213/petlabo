@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://erabita.jp/articles/overseas-voltage-transformer-guide.html</loc><lastmod>2026-09-06</lastmod><priority>0.8</priority></url>
+  <url><loc>https://erabita.jp/articles/travel-transformer-power-goods-compare.html</loc><lastmod>2026-09-06</lastmod><priority>0.8</priority></url>
+  <url><loc>https://erabita.jp/articles/semi-solid-power-bank-guide.html</loc><lastmod>2026-09-06</lastmod><priority>0.8</priority></url>
+  <url><loc>https://erabita.jp/articles/iface-serelu-compare.html</loc><lastmod>2026-09-06</lastmod><priority>0.8</priority></url>
   <url><loc>https://erabita.jp/articles/an-dc006-guide.html</loc><lastmod>2026-09-03</lastmod><priority>0.8</priority></url>
   <url><loc>https://erabita.jp/articles/an-dc006-compare.html</loc><lastmod>2026-09-03</lastmod><priority>0.8</priority></url>
   <url><loc>https://erabita.jp/articles/shark-blastboss-guide.html</loc><lastmod>2026-09-03</lastmod><priority>0.8</priority></url>
@@ -13,7 +17,8 @@
   <url><loc>https://erabita.jp/articles/benq-screenbar-max-guide.html</loc><lastmod>2026-09-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://erabita.jp/articles/benq-screenbar-max-compare.html</loc><lastmod>2026-09-01</lastmod><priority>0.8</priority></url>
   <url>
-    $12026-09-03</lastmod>
+    <loc>https://erabita.jp/</loc>
+    <lastmod>2026-09-06</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
